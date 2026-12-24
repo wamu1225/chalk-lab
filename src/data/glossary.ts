@@ -89,7 +89,7 @@ export const glossary: GlossaryEntry[] = [
   },
   {
     term: 'テーラーズチョーク',
-    description: '裁縫で布に印をつける道具（チャコ）。現在はロウ（ワックス）系が多く、当て紙＋低温アイロンで布をいためずに消せます。',
+    description: '裁縫で布に印をつける道具（チャコ）。ロウ（ワックス）系などがあり、ロウ系は当て紙＋低温アイロンで布をいためずに消せます。',
     relatedSectionId: 'sports',
   },
   {

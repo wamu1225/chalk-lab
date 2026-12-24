@@ -132,7 +132,7 @@ export const CHALK_CARDS: ChalkCard[] = [
   {
     id: 'tailors-chalk', name: 'テーラーズチャコ', emoji: '🧵', rarity: 2, category: 'sports',
     front: '裁縫で布に印をつけるチョーク。',
-    back: '今はロウ（ワックス）系が多い。当て紙＋低温アイロンでロウを紙に転写すると、布をいためずに消せる。',
+    back: 'ロウ（ワックス）系などがある。当て紙＋低温アイロンでロウを紙に転写すると、布をいためずに消せる。',
     relatedSectionId: 'sports',
   },
 
@@ -148,7 +148,7 @@ export const CHALK_CARDS: ChalkCard[] = [
   {
     id: 'blackboard', name: '黒板 vs ホワイトボード', emoji: '⚖️', rarity: 1, category: 'compare',
     front: 'どっちが上ではなく、場面で選ぶのが正解。',
-    back: '黒板＋チョークは大きく安く力加減で表現でき、塗り直しで何十年も使える。ホワイトボードは粉なしで消しやすいがインク補充が要る。',
+    back: '黒板＋チョークは大きく安く力加減で表現でき、丈夫な表面で何十年も使える。ホワイトボードは粉なしで消しやすいがインク補充が要る。',
     relatedSectionId: 'whiteboard',
   },
 
@@ -210,7 +210,7 @@ export const CHALK_CARDS: ChalkCard[] = [
   {
     id: 'dover', name: 'ドーバーの白い崖', emoji: '', rarity: 2, category: 'geology',
     front: 'イギリス・ドーバー海峡の真っ白な崖。',
-    back: '何キロも続く白い崖は、すべて小さなプランクトンの殻が積もってできた白亜です。',
+    back: '何キロも続く白い崖は、おもに小さなプランクトンの殻が積もってできた白亜です。',
     relatedSectionId: 'geology',
   },
   {

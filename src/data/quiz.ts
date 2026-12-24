@@ -101,9 +101,9 @@ export const QUIZ: QuizQuestion[] = [
   },
   {
     q: '黒板がホワイトボードに対して持つ、長く使える利点は？',
-    choices: ['電気で光る', '表面がすり減っても塗り直して何十年も使える', '折りたためる', '水に浮く'],
+    choices: ['電気で光る', '表面が丈夫で何十年も使える', '折りたためる', '水に浮く'],
     answer: 1, difficulty: 2,
-    explain: '黒板は表面がすり減っても再塗装でよみがえり、何十年も使い続けられます。ホワイトボードは表面が傷むと消えにくくなります。',
+    explain: 'いまの学校の黒板に多いホーローは、ガラス質の丈夫な表面ですり減りにくく、何十年も使い続けられます（塗装の黒板は塗り直しもできます）。ホワイトボードは表面が傷むと消えにくくなります。',
     relatedSectionId: 'whiteboard', relatedCardId: 'blackboard',
   },
   {
@@ -215,7 +215,7 @@ export const QUIZ: QuizQuestion[] = [
     q: '白い崖（白亜の地層）で有名な、イギリスの海峡は？',
     choices: ['ジブラルタル海峡', 'ドーバー海峡', 'ベーリング海峡', 'マゼラン海峡'],
     answer: 1, difficulty: 2,
-    explain: 'ドーバー海峡に面した「白い崖」は、すべて小さなプランクトンの殻が積もってできたものです。',
+    explain: 'ドーバー海峡に面した「白い崖」は、おもに小さなプランクトンの殻が積もってできたものです。',
     relatedSectionId: 'geology', relatedCardId: 'chalk-rock',
   },
   {
