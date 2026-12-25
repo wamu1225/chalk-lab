@@ -13,7 +13,7 @@ export const TRIVIA: Trivia[] = [
   { text: '捨てられるホタテの貝殻が、エコなチョークに生まれ変わっています。', sectionId: 'making' },
   { text: 'ビリヤードの「チョーク」は黒板用とは別物。キュー先の革に摩擦をつける専用品です。', sectionId: 'sports' },
   { text: '恐竜時代「白亜紀（Cretaceous）」の語源は、ラテン語でチョークを意味する creta。', sectionId: 'geology' },
-  { text: '黒板は表面がすり減っても塗り直せて、何十年も使い続けられます。', sectionId: 'whiteboard' },
+  { text: 'いまの学校の黒板に多いホーローは、ガラス質の丈夫な表面ですり減りにくく、何十年も使われます。', sectionId: 'whiteboard' },
   { text: 'チョークが黒板に残るのは、けずれた粉が表面の細かなデコボコにひっかかるから。', sectionId: 'basics' },
   { text: '石膏チョークは、焼き石膏に水を混ぜると化学反応で固まり、もう元の粉には戻りません。', sectionId: 'making' },
 ];
