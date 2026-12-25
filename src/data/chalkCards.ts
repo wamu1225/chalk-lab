@@ -70,7 +70,7 @@ export const CHALK_CARDS: ChalkCard[] = [
   {
     id: 'gypsum', name: '石膏（せっこう）', emoji: '🧱', rarity: 2, category: 'material',
     front: '焼き石膏に水を混ぜると固まる、もう一つのチョーク材料。',
-    back: '硫酸カルシウム。水と反応して固まると元の粉には戻らない（不可逆）。やわらかく太字向きだが粉が舞いやすい。',
+    back: '硫酸カルシウム。水と反応して固まると、乾かすだけでは元の粉に戻らない。やわらかく太字向きだが粉が舞いやすい。',
     relatedSectionId: 'making',
   },
 
@@ -92,7 +92,7 @@ export const CHALK_CARDS: ChalkCard[] = [
   {
     id: 'coccolith', name: '円石藻（えんせきそう）', emoji: '🦠', rarity: 3, category: 'geology',
     front: '白い崖を作った、目に見えない小さなプランクトン。',
-    back: '炭酸カルシウムの殻（コッコリス）の大きさは髪の毛の太さの約10分の1。その殻が積もり固まって白亜の地層になった。',
+    back: '炭酸カルシウムの殻（コッコリス）の大きさは数千分の1ミリほど。その殻が積もり固まって白亜の地層になった。',
     relatedSectionId: 'geology',
   },
   {
@@ -120,13 +120,13 @@ export const CHALK_CARDS: ChalkCard[] = [
   {
     id: 'climbing', name: 'クライミングチョーク', emoji: '🧗', rarity: 2, category: 'sports',
     front: '手にぬる白い粉。すべり止め…ではない？',
-    back: '主成分は炭酸マグネシウム。摩擦を増やすのではなく、手の汗を吸ってサラサラに保つことで「汗によるすべり」を取りのぞくのが本当の役割。',
+    back: '主成分は炭酸マグネシウム。おもな役割は、手の汗を吸ってサラサラに保ち、汗ですべるのを防ぐこと。',
     relatedSectionId: 'sports',
   },
   {
     id: 'billiard', name: 'ビリヤードチョーク', emoji: '🎱', rarity: 2, category: 'sports',
     front: 'キュー先にこすりつける、青や緑の小さな立方体。',
-    back: 'キュー先の革と球がすべらないよう摩擦をつける。成分は黒板用と違い、ケイ酸塩系の専用品。',
+    back: 'キュー先の革と球がすべらないよう摩擦をつける。成分は黒板用と違い、シリカ（二酸化ケイ素）系の専用品。',
     relatedSectionId: 'sports',
   },
   {
@@ -167,8 +167,8 @@ export const CHALK_CARDS: ChalkCard[] = [
   },
   {
     id: 'school-spec', name: '学校用のサイズ', emoji: '', rarity: 1, category: 'board',
-    front: '日本の学校用チョークは、長さ約6.5cmが標準。',
-    back: '工場では、練った材料を機械から円柱状に押し出し、約6.5cmに切りそろえて作る。「押し出して・切って・乾かす」は、うどんやパスタの製造ともよく似た方式。',
+    front: '日本の学校で使う炭酸カルシウム製チョークは、長さ約6.3cmが一般的。',
+    back: '工場では、練った材料を機械から円柱状に押し出し、63mmに切りそろえて作る。「押し出して・切って・乾かす」は、うどんやパスタの製造ともよく似た方式。',
     relatedSectionId: 'types',
   },
   {
@@ -192,7 +192,7 @@ export const CHALK_CARDS: ChalkCard[] = [
   {
     id: 'recycle', name: '資源の循環', emoji: '', rarity: 2, category: 'eco',
     front: 'ごみを毎日使う道具に変える「資源の循環」。',
-    back: '日本では2005年からホタテ貝の微粉末を配合したチョークが作られ、いまでは年間およそ60トンもの貝殻が、毎日使う道具としてよみがえっているという。',
+    back: '日本では2005年からホタテ貝の微粉末を配合したチョークが作られ、いまでは毎年約80トンの貝殻がチョークの原料に使われているとされる。',
     relatedSectionId: 'making',
   },
   {

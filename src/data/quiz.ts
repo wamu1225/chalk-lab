@@ -58,10 +58,10 @@ export const QUIZ: QuizQuestion[] = [
     relatedSectionId: 'hagoromo', relatedCardId: 'hagoromo',
   },
   {
-    q: 'クライミングで手にぬる白い粉。本当の役割は？',
+    q: 'クライミングで手にぬる白い粉の、おもな役割は？',
     choices: ['手をザラザラさせる', '手の汗を吸ってサラサラに保つ', '岩をやわらかくする', '手をあたためる'],
     answer: 1, difficulty: 2,
-    explain: '主成分の炭酸マグネシウムは吸水性が高く、汗を吸って手を乾かします。摩擦を増やすのではなく「汗によるすべり」を取りのぞくのが目的です。',
+    explain: '主成分の炭酸マグネシウムは吸水性が高く、汗を吸って手を乾かします。手指が汗ですべってホールドから落ちるのを防ぐのが、おもな役割です。',
     relatedSectionId: 'sports', relatedCardId: 'climbing',
   },
   {
@@ -89,14 +89,14 @@ export const QUIZ: QuizQuestion[] = [
     q: '石膏チョークは「焼き石膏」に何を混ぜると固まる？',
     choices: ['水', '油', 'お酢', '砂糖'],
     answer: 0, difficulty: 2,
-    explain: '焼き石膏に水を混ぜると化学反応（水和反応）で固まります。一度固まると元の粉には戻りません（不可逆）。',
+    explain: '焼き石膏に水を混ぜると化学反応（水和反応）で固まります。固まったものは、水分を乾かすだけでは元の焼き石膏に戻りません（もう一度加熱すると焼き石膏にできます）。',
     relatedSectionId: 'making', relatedCardId: 'gypsum',
   },
   {
-    q: '日本の学校用チョークの長さは、標準的におよそどれくらい？',
-    choices: ['約2cm', '約6.5cm', '約15cm', '約30cm'],
+    q: '日本の学校で使う炭酸カルシウム製チョークの長さは、およそどれくらい？',
+    choices: ['約2cm', '約6.3cm', '約15cm', '約30cm'],
     answer: 1, difficulty: 2,
-    explain: '学校用は長さ約6.5cmの棒が標準的なサイズとして広く使われています。',
+    explain: '炭酸カルシウム製は長さ63mm（約6.3cm）の棒が一般的です。石膏製は約80mmと、少し長めに作られています。',
     relatedSectionId: 'types', relatedCardId: 'dustless',
   },
   {
@@ -108,9 +108,9 @@ export const QUIZ: QuizQuestion[] = [
   },
   {
     q: '円石藻の殻（コッコリス）の大きさは、どれくらい小さい？',
-    choices: ['髪の毛の太さの約10分の1', 'ゴマつぶくらい', '米つぶくらい', '1cmくらい'],
+    choices: ['数千分の1ミリほど', 'ゴマつぶくらい', '米つぶくらい', '1cmくらい'],
     answer: 0, difficulty: 3,
-    explain: '殻はおおよそ髪の毛の太さの10分の1ほど。その小さな殻が積もって、あの巨大な白い崖を作りました。',
+    explain: '殻は数千分の1ミリほどで、髪の毛の太さよりずっと小さいものです。その小さな殻が積もって、あの巨大な白い崖を作りました。',
     relatedSectionId: 'geology', relatedCardId: 'coccolith',
   },
   {
@@ -122,23 +122,23 @@ export const QUIZ: QuizQuestion[] = [
   },
   {
     q: '羽衣チョークが「手が汚れにくい」とされた理由は？',
-    choices: ['表面に薄いワックス（ロウ）の膜がある', '中が空どう', '水をはじく金属製', '静電気を出す'],
+    choices: ['表面がコーティングされている', '中が空どう', '水をはじく金属製', '静電気を出す'],
     answer: 0, difficulty: 2,
-    explain: '表面の薄いワックスの膜のおかげで、長時間書いても指に白い粉がつきにくいのが特徴でした。',
+    explain: '表面のコーティングのおかげで、長時間書いても指に白い粉がつきにくいのが特徴です。',
     relatedSectionId: 'hagoromo', relatedCardId: 'hagoromo',
   },
   {
     q: '2015年の羽衣文具 廃業時、世界の数学界で起きた騒動の通称は？',
     choices: ['チョークラッシュ', 'Chalkapocalypse（チョーク黙示録）', 'ホワイトアウト', 'チョークショック'],
     answer: 1, difficulty: 3,
-    explain: '研究者たちが退職までに必要な本数を計算し、10〜15年分を一気に買い集めたことから、こう呼ばれました。',
+    explain: '廃業の知らせを受けて買いだめに走る数学者が相次ぎ、15年分を買いためた人もいたと報じられています。この騒ぎをこう呼ぶ人がいました。',
     relatedSectionId: 'hagoromo', relatedCardId: 'hagoromo',
   },
   {
     q: 'ホタテ貝殻を再生チョークに混ぜる割合は、およそどれくらい？',
     choices: ['全体の約1割', '全体の約8割', 'ほぼ100%', '0.01%'],
     answer: 0, difficulty: 3,
-    explain: '混ぜすぎると硬くなりすぎて黒板を傷つけるため、約1割の配合で折れにくさと書き味を両立させています。',
+    explain: '割合を高くすると硬くなって書き味が落ちるため、約1割の配合で折れにくさと書き味を両立させています。',
     relatedSectionId: 'making', relatedCardId: 'scallop',
   },
   {
@@ -178,7 +178,7 @@ export const QUIZ: QuizQuestion[] = [
   },
   {
     q: 'ホワイトボードの弱点として正しいのは？',
-    choices: ['粉がたくさん出る', 'マーカーのインク補充・交換が必要', '水で消えない', '色が一切使えない'],
+    choices: ['粉がたくさん出る', 'マーカーのインク補充・交換が必要', '一度書くと消せない', '色が一切使えない'],
     answer: 1, difficulty: 1,
     explain: 'ホワイトボードは粉が出ず消しやすい一方、マーカーのインクが乾いたり補充・交換が必要になります。',
     relatedSectionId: 'whiteboard', relatedCardId: 'blackboard',
@@ -191,10 +191,10 @@ export const QUIZ: QuizQuestion[] = [
     relatedSectionId: 'making', relatedCardId: 'making',
   },
   {
-    q: '食物アレルギーに配慮し、原因になりうる原材料を含まないよう作られたチョークがあります。配慮の対象は何品目？',
+    q: '日本理化学工業が、ダストレスチョークに含まれていないと公式サイトで説明している食物アレルゲンは何品目？',
     choices: ['3品目', '28品目', '100品目', '1品目'],
     answer: 1, difficulty: 3,
-    explain: 'アレルギーの特定原材料等28品目を含まないように配慮して作られた製品があります（とはいえチョークは食べ物ではありません）。28品目は改正前の数で、2026年4月の改正で義務表示にカシューナッツ、推奨表示にピスタチオが加わり、いまは29品目です。',
+    explain: '食品表示が義務または推奨とされる28品目を含まないと説明されています（とはいえチョークは食べ物ではありません）。28品目は改正前の数で、2026年4月の改正でカシューナッツが推奨表示から義務表示に移り、推奨表示にピスタチオが加わって、いまは29品目です。',
     relatedSectionId: 'health', relatedCardId: 'dust',
   },
   {
@@ -208,7 +208,7 @@ export const QUIZ: QuizQuestion[] = [
     q: '廃業した羽衣チョークの製法を受け継いだ韓国の会社は？',
     choices: ['セジョンモール', 'サムスン', 'ヒュンダイ', 'ロッテ'],
     answer: 0, difficulty: 3,
-    explain: '愛用者だった人物が韓国に設立した「セジョンモール」が製造設備と技術を引き継ぎ、生産を続けています。',
+    explain: '羽衣チョークを韓国に輸入していた「セジョンモール」が、製造設備と技術を引き継ぎ、生産を続けています。',
     relatedSectionId: 'hagoromo', relatedCardId: 'hagoromo',
   },
   {
