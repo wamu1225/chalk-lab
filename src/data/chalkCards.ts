@@ -192,7 +192,7 @@ export const CHALK_CARDS: ChalkCard[] = [
   {
     id: 'recycle', name: '資源の循環', emoji: '', rarity: 2, category: 'eco',
     front: 'ごみを毎日使う道具に変える「資源の循環」。',
-    back: '日本では2005年からホタテ貝の微粉末を配合したチョークが作られ、いまでは毎年約80トンの貝殻がチョークの原料に使われているとされる。',
+    back: '日本では2005年からホタテ貝の微粉末を配合したチョークが作られている。北海道の研究機関の資料では、毎年約80トンの貝殻が原料に使われているとされる。',
     relatedSectionId: 'making',
   },
   {
