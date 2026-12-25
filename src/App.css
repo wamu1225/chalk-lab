@@ -80,7 +80,7 @@
 .read-item-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .read-item-title { font-weight: 800; color: var(--board); }
 .read-item-desc { font-size: 0.85rem; color: var(--ink-soft); line-height: 1.6; }
-.read-item-arrow { flex: none; color: var(--accent); font-weight: 800; font-size: 1.1rem; }
+.read-item-arrow { flex: none; color: #8d691c; font-weight: 800; font-size: 1.1rem; }
 
 .home-section-title {
   font-size: 1.3rem;
