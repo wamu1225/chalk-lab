@@ -70,7 +70,7 @@ export const CHALK_CARDS: ChalkCard[] = [
   {
     id: 'gypsum', name: '石膏（せっこう）', emoji: '🧱', rarity: 2, category: 'material',
     front: '焼き石膏に水を混ぜると固まる、もう一つのチョーク材料。',
-    back: '硫酸カルシウム。水と反応して固まると、乾かすだけでは元の粉に戻らない。やわらかく太字向きだが粉が舞いやすい。',
+    back: '硫酸カルシウム。水と反応して固まると、乾かすだけでは元の粉に戻りません。やわらかく太字向きだが粉が舞いやすい。',
     relatedSectionId: 'making',
   },
 
